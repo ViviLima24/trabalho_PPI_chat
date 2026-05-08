@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAT - Mensagens</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex flex-col min-h-screen bg-base-200">
+    <header class="navbar bg-blue-900 text-white px-8 shadow-md">
+        <div class="flex-1 font-bold text-xl text-white">CHAT - Mensagens</div>
+        <button onclick="logout()" class="btn btn-ghost btn-sm text-white">Sair</button>
+    </header>
+
+    <main class="flex-grow p-6 flex gap-4 max-w-6xl mx-auto w-full">
+        <div class="w-1/4 bg-base-100 rounded-box shadow-lg p-4 space-y-2 border border-base-300">
+            <h2 class="font-bold border-b pb-2 mb-2">Conversas</h2>
+            <button id="btnChat1" class="btn btn-ghost w-full justify-start text-info">Chat 1</button>
+            <button id="btnChat2" class="btn btn-ghost w-full justify-start">Chat 2</button>
+        </div>
+
+        <div class="flex-grow flex flex-col h-[550px] bg-base-100 rounded-box shadow-lg p-4 border border-base-300">
+            <h2 id="nomeChatAtivo" class="font-bold text-lg mb-4 text-info border-b pb-2">Geral</h2>
+            
+            <div id="historico" class="flex-grow overflow-y-auto p-2 space-y-2 scroll-smooth">
+                </div>
+
+            <div class="flex gap-2 mt-4 pt-4 border-t border-base-200">
+                <input type="text" id="inputMsg" placeholder="Digite sua mensagem..." class="input input-bordered flex-grow" />
+                <button id="btnEnviar" class="btn bg-blue-800 hover:bg-blue-900 text-white border-none">Enviar</div>
+        </div>
+    </main>
+
+    <footer class="footer bg-neutral text-neutral-content p-8 flex justify-around items-center border-t border-base-300">
+        <aside class="flex items-center gap-4">
+            <img src="https://docente.ifrn.edu.br/marcelobarbosa/imagens/ifrn-santa-cruz/view" alt="IFRN" class="w-16">
+            <div>
+                <p class="font-bold">IFRN Campus Santa Cruz</p>
+                <p>Trabalho de Programação para Internet</p>
+                <p>Prof. Marcelo Figueiredo Barbosa Júnior</p>
+            </div>
+        </aside>
+        <nav>
+            <h6 class="footer-title">Desenvolvedores</h6>
+            <p>Jarciel, Vitoria</p>
+            <div class="flex gap-2 mt-2">
+                <a href="https://daisyui.com" target="_blank" class="link link-hover text-xs text-neutral-content/70">DaisyUI 5</a>
+                <a href="https://tailwindcss.com" target="_blank" class="link link-hover text-xs text-neutral-content/70">Tailwind 4</a>
+            </div>
+        </nav>
+    </footer>
+
+    <script src="chat.js"></script>
+</body>
+</html>
